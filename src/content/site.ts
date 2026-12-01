@@ -103,7 +103,7 @@ export const about = {
   credentials: 'Certified in Veterinary Massage & Rehabilitative Therapy (CVMRT)',
   paragraphs: [
     // TODO: replace with Lisa's own words
-    "[LISA'S STORY — her background, her own animals, and why she started Painted Sage.]",
+  
     "Based in Lander and happy to travel throughout Fremont County to see clients where they're most comfortable.",
   ],
   imageAlt: 'Painted Sage illustration of a horse and dog with Indian paintbrush',
