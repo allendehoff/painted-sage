@@ -17,11 +17,11 @@ export const business = {
 
 export const contact = {
   // TODO: fill in real details
-  email: 'hello@example.com',
+  email: 'paintedsageanimalwellness@gmail.com',
   // TODO: add the phone number back once the Google Voice business number is
   // set up. Uncomment the line below with the new number, then uncomment the
   // phone code in src/components/Footer/Footer.tsx (search for "TODO").
-  // phone: '(307) 555-0100',
+  phone: '(307) 438-9363',
   facebookUrl: 'https://www.facebook.com/',
   instagramUrl: 'https://www.instagram.com/',
 };
