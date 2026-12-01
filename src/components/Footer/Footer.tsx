@@ -8,17 +8,13 @@ import styles from './Footer.module.css';
  * The menu's "Contact" button and the hero's booking button scroll here
  * (id="contact").
  *
- *  - Email, Facebook, Instagram: `contact` in src/content/site.ts
- *    (phone is temporarily hidden; see the TODO below)
+ *  - Email, phone, Facebook, Instagram: `contact` in src/content/site.ts
  *  - Heading and sentence:              `footer` in src/content/site.ts
  *  - The copyright year updates itself automatically.
  */
 export default function Footer() {
   const year = new Date().getFullYear();
-  // TODO: phone number is hidden until the Google Voice business number is set
-  // up. To bring it back: add `phone` to `contact` in src/content/site.ts, then
-  // uncomment this line and the phone link further down.
-  // const phoneHref = `tel:${contact.phone.replace(/[^\d+]/g, '')}`;
+  const phoneHref = `tel:${contact.phone.replace(/[^\d+]/g, '')}`;
 
   return (
     <footer id="contact" className={styles.footer}>
@@ -34,11 +30,9 @@ export default function Footer() {
             <a href={`mailto:${contact.email}`} className={styles.link}>
               {contact.email}
             </a>
-            {/* TODO: uncomment after Google Voice setup (see the note at the top of this function)
             <a href={phoneHref} className={styles.link}>
               {contact.phone}
             </a>
-            */}
           </div>
 
           <div className={styles.column}>
