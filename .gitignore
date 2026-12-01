@@ -1,0 +1,16 @@
+# Dependencies and build output
+node_modules
+dist
+*.tsbuildinfo
+
+# Original brand files (logo package, full-size photos). The images the site
+# actually uses are copied into src/assets and public/.
+/assets/
+
+# OS / editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+*.log
+.env
+.env.*

@@ -1,0 +1,12 @@
+/*
+ * Styles for the Container component (Container.tsx).
+ * Colors, fonts and spacing come from variables in src/styles/theme.css —
+ * change them there to restyle the whole site, or here for just this part.
+ */
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}

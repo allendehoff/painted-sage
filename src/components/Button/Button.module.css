@@ -1,0 +1,31 @@
+/*
+ * Styles for the Button component (Button.tsx).
+ * Colors, fonts and spacing come from variables in src/styles/theme.css —
+ * change them there to restyle the whole site, or here for just this part.
+ */
+
+.button {
+  display: inline-block;
+  background: var(--color-rust);
+  color: var(--color-white);
+  font-weight: var(--weight-bold);
+  text-decoration: none;
+  border-radius: var(--radius);
+  transition: background-color 0.15s ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: var(--color-rust-dark);
+  color: var(--color-white);
+}
+
+.sm {
+  padding: 0.7rem 1.25rem;
+  font-size: var(--text-sm);
+}
+
+.md {
+  padding: 0.95rem 1.65rem;
+  font-size: var(--text-base);
+}

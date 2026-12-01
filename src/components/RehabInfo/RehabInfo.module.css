@@ -1,0 +1,54 @@
+/*
+ * Styles for the RehabInfo component (RehabInfo.tsx).
+ * Colors, fonts and spacing come from variables in src/styles/theme.css —
+ * change them there to restyle the whole site, or here for just this part.
+ */
+
+.section {
+  padding-block: 5.5rem 4.5rem;
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 4rem;
+}
+
+.text,
+.box {
+  flex: 1 1 420px;
+  min-width: 0;
+}
+
+.heading {
+  margin-bottom: 1.125rem;
+  font-size: var(--text-h2);
+  font-weight: var(--weight-semibold);
+  color: var(--color-heading);
+}
+
+.paragraph + .paragraph {
+  margin-top: var(--space-md);
+}
+
+.box {
+  padding: 2rem 2.25rem;
+  background: var(--color-sage-light);
+  border-radius: var(--radius);
+}
+
+.boxHeading {
+  margin-bottom: var(--space-sm);
+  font-size: 1.75rem;
+  font-weight: var(--weight-bold);
+  color: var(--color-heading);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin: 0;
+  padding-left: 1.25rem;
+}

@@ -1,0 +1,77 @@
+/*
+ * Painted Sage design tokens.
+ * Change a value here and it updates everywhere it's used.
+ * Components only ever reference these variables, never raw hex codes.
+ */
+:root {
+  /* ---- Brand palette ------------------------------------------------ */
+  --color-linen: #fbf7ec;        /* page background */
+  --color-sage: #a3b08f;         /* header, band behind the hero photo */
+  --color-sage-light: #e4e7d6;   /* "Who I help" section, info box */
+  --color-sage-dark: #5e6b45;    /* footer */
+  --color-butter: #f3e6b8;       /* hero card, About band */
+  --color-rust: #9a4527;         /* buttons, accents */
+  --color-rust-dark: #7a361e;    /* button hover */
+  --color-brown: #5e4a08;        /* small labels on light backgrounds */
+  --color-brown-light: #6c5405;  /* card accent (from logo) */
+  --color-olive: #8a8a2e;        /* card accent (from logo stems) */
+  --color-forest: #26301a;       /* text on sage */
+  --color-heading: #3f4a2c;      /* headings on light backgrounds */
+  --color-text: #2b2a1e;         /* body text */
+  --color-text-muted: #3f4530;   /* secondary text on butter */
+  --color-on-dark: #fbf7ec;      /* text on the footer */
+  --color-on-dark-muted: #e6e8da;
+  --color-on-dark-line: #7a8762;
+  --color-white: #ffffff;
+
+  /* ---- Typography --------------------------------------------------- */
+  /* Fonts are loaded in index.html; update both places if you swap them. */
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Nunito Sans', system-ui, sans-serif;
+
+  --text-xs: 0.8125rem;   /* 13px eyebrow labels */
+  --text-sm: 0.9375rem;   /* 15px nav */
+  --text-md: 1rem;        /* 16px card text */
+  --text-base: 1.0625rem; /* 17px body */
+  --text-lg: 1.125rem;    /* 18px lead text */
+  --text-h3: 1.625rem;    /* 26px */
+  --text-h2: clamp(2.25rem, 4vw, 2.875rem);   /* up to 46px */
+  --text-h1: clamp(2.5rem, 5vw, 3.375rem);    /* up to 54px */
+
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --line-height-body: 1.6;
+  --line-height-heading: 1.06;
+  --tracking-eyebrow: 0.16em;
+
+  /* ---- Layout & spacing --------------------------------------------- */
+  --container-width: 1200px;
+  --gutter: 2rem;          /* side padding on every section */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 3.5rem;
+  --section-padding: 5rem; /* top/bottom padding of full-width sections */
+
+  /* ---- Shape -------------------------------------------------------- */
+  --radius: 6px;
+  --radius-pill: 999px;
+  --shadow-card: 0 10px 30px rgba(40, 40, 20, 0.12);
+
+  /* ---- Hero --------------------------------------------------------- */
+  --hero-image-height: 580px;
+  --hero-card-overlap: 170px; /* how far the card rises over the photo */
+}
+
+@media (max-width: 720px) {
+  :root {
+    --gutter: 1.25rem;
+    --section-padding: 3.5rem;
+    --hero-image-height: 360px;
+    --hero-card-overlap: 80px;
+  }
+}

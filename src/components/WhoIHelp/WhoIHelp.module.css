@@ -1,0 +1,57 @@
+/*
+ * Styles for the WhoIHelp component (WhoIHelp.tsx).
+ * Colors, fonts and spacing come from variables in src/styles/theme.css —
+ * change them there to restyle the whole site, or here for just this part.
+ */
+
+.section {
+  padding-block: var(--section-padding);
+  background: var(--color-sage-light);
+}
+
+.heading {
+  margin-bottom: 2.25rem;
+  font-size: var(--text-h2);
+  font-weight: var(--weight-semibold);
+  color: var(--color-heading);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  padding: 1.75rem;
+  background: var(--color-linen);
+  border-radius: var(--radius);
+  border-top: 5px solid var(--card-accent);
+}
+
+.cardTitle {
+  margin-bottom: var(--space-xs);
+  font-size: var(--text-h3);
+  font-weight: var(--weight-bold);
+}
+
+.cardBody {
+  font-size: var(--text-md);
+}
+
+/* Card accent colors — referenced by `accent` in src/content/site.ts */
+.rust {
+  --card-accent: var(--color-rust);
+}
+
+.brown {
+  --card-accent: var(--color-brown-light);
+}
+
+.olive {
+  --card-accent: var(--color-olive);
+}
+
+.sage {
+  --card-accent: var(--color-sage);
+}

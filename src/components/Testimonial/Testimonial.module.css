@@ -1,0 +1,81 @@
+/*
+ * Styles for the Testimonial component (Testimonial.tsx).
+ * Colors, fonts and spacing come from variables in src/styles/theme.css —
+ * change them there to restyle the whole site, or here for just this part.
+ */
+
+.card {
+  display: flex;
+  gap: var(--space-xl);
+  padding: var(--space-xl);
+  background: var(--color-butter);
+  border-radius: var(--radius);
+}
+
+/* ---- Layouts (chosen automatically by number of photos) ---------------- */
+
+/* One photo: photo on the left, text on the right; wraps on small screens */
+.single {
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.single .images {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.single .text {
+  flex: 1.3 1 360px;
+  min-width: 0;
+}
+
+.single .image {
+  height: 320px;
+}
+
+/* Two or more photos: a row of photos above the text */
+.gallery {
+  flex-direction: column;
+}
+
+.gallery .images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-md);
+}
+
+.gallery .image {
+  height: 260px;
+}
+
+/* ---- Pieces ------------------------------------------------------------ */
+
+.image {
+  width: 100%;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.headline {
+  margin-bottom: var(--space-md);
+  font-size: var(--text-h2);
+  font-weight: var(--weight-semibold);
+  color: var(--color-heading);
+}
+
+.paragraph + .paragraph {
+  margin-top: var(--space-sm);
+}
+
+.attribution {
+  margin-top: var(--space-lg);
+  font-weight: var(--weight-bold);
+  color: var(--color-brown);
+}
+
+@media (max-width: 720px) {
+  .card {
+    padding: var(--space-lg);
+  }
+}

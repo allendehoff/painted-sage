@@ -1,0 +1,51 @@
+/*
+ * Styles for the Hero component (Hero.tsx).
+ * Colors, fonts and spacing come from variables in src/styles/theme.css —
+ * change them there to restyle the whole site, or here for just this part.
+ */
+
+.hero {
+  background: var(--color-sage);
+  padding-bottom: 4.5rem;
+}
+
+.image {
+  width: 100%;
+  height: var(--hero-image-height);
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+.card {
+  position: relative;
+  margin-top: calc(var(--hero-card-overlap) * -1);
+  max-width: 620px;
+  padding: var(--space-xl) 2.75rem;
+  background: var(--color-butter);
+  color: var(--color-heading);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+}
+
+.heading {
+  margin: var(--space-sm) 0 var(--space-md);
+  font-size: var(--text-h1);
+  font-weight: var(--weight-semibold);
+  color: var(--color-forest);
+}
+
+.body {
+  margin-bottom: 1.75rem;
+  font-size: var(--text-lg);
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 720px) {
+  .hero {
+    padding-bottom: var(--space-xl);
+  }
+
+  .card {
+    padding: var(--space-lg);
+  }
+}

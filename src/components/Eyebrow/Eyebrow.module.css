@@ -1,0 +1,24 @@
+/*
+ * Styles for the Eyebrow component (Eyebrow.tsx).
+ * Colors, fonts and spacing come from variables in src/styles/theme.css —
+ * change them there to restyle the whole site, or here for just this part.
+ */
+
+.eyebrow {
+  font-size: var(--text-xs);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+}
+
+.brown {
+  color: var(--color-brown);
+}
+
+.rust {
+  color: var(--color-rust);
+}
+
+.butter {
+  color: var(--color-butter);
+}
